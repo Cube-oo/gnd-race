@@ -1,0 +1,104 @@
+.nav [role=tablist]{flex-wrap:wrap}
+.nav button{padding-inline:15px;white-space:nowrap}
+.nav .nav-guide{font-size:.875rem}
+.nav button:hover{color:var(--cyan)}
+.nav button[aria-selected=true]:hover{color:#000}
+.heat-button,.heat-button .muted,#heat-meta,.field,.wide,.race-panel,.race-bar>*{min-width:0;overflow-wrap:anywhere}
+.heat-button{grid-template-columns:minmax(0,1fr)}
+.race-panel{line-height:1.45}
+.race-panel h3,.race-panel .field,#dialog .field{font-size:.875rem}
+.race-panel h2{line-height:1.5}
+.race-panel button{white-space:normal;overflow-wrap:anywhere}
+.race-bar,.quad-linked,.brief-match{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.race-bar{margin:0 0 14px}
+.race-bar .actions{align-items:center}
+.race-flag,.quad-profile>.race-bar>strong,.quad-linked strong,.brief-priority{color:var(--yellow)}
+.race-flag{font-size:.875rem}
+.race-muted,.race-issue small,.import-list small,.race-stats small,.axis-before{display:block;color:#b1b8b4;font-size:.875rem;line-height:1.5}
+.race-alert,.import-list .race-alert,.axis-measure .race-alert{color:#ff857c}
+.race-check{display:flex;align-items:center;gap:10px;font-size:.9375rem;line-height:1.5;overflow-wrap:anywhere}
+.race-check input{flex:none;margin:0}
+.import-list{max-height:30vh;overflow:auto;margin:8px 0 18px}
+.import-list label{border-bottom:1px solid var(--line);padding:11px 6px}
+.import-list label:hover{background:#121307}
+.quad-linked,.quad-profile,.flight-strip,.brief-bottom{border-top:1px solid var(--yellow);padding:18px 0}
+.quad-profile{border-color:var(--line)}
+.quad-profile>.race-bar>strong{font-size:1.125rem}
+.quad-linked details{width:100%}
+.quad-linked{border-bottom:1px solid var(--line);margin-bottom:20px}
+.quad-details{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(158px,100%),1fr));gap:18px;margin:12px 0}
+.quad-details dt,.brief-data dt{color:#b1b8b4;font-size:.875rem}
+.quad-details dd,.brief-data dd{margin:4px 0 0;overflow-wrap:anywhere}
+.race-panel summary{cursor:pointer;color:var(--cyan);padding:10px 0;font-size:.9375rem}
+.race-panel summary:hover,.race-help:hover{color:var(--yellow)}
+.race-help{display:inline-block;margin-top:18px;font-size:.875rem}
+.race-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--yellow)}
+.race-stats button,.axis-measure,.race-issue{display:grid;text-align:left;background:none;border:0;justify-content:stretch;min-width:0;padding:14px;gap:5px}
+.race-stats button+button,.axis-measure{border-left:1px solid var(--line)}
+.race-stats button:hover,.axis-measure:hover,.race-issue:hover{background:#0d1414;box-shadow:inset 0 -2px var(--cyan)}
+.race-stats strong{font-size:1.5rem;color:var(--yellow);font-weight:normal}
+.flight-strip canvas{width:100%;height:130px;display:block;background:#050706}
+.flight-strip .race-bar{margin:0 0 8px}
+.flight-strip .race-bar:nth-of-type(2){margin:6px 0 0}
+.flight-strip .segmented button{font-size:.875rem}
+.brief-choice{width:min(360px,100%)}
+.brief-match{padding:10px 0;border-top:1px solid var(--line);font-size:.875rem;color:var(--cyan)}
+.brief-match p{color:#f9e074}
+.brief-match .race-check{color:var(--text);font-size:.875rem}
+.race-axes{margin:12px 0;border-block:1px solid var(--line)}
+.axis-line{display:grid;grid-template-columns:80px repeat(3,minmax(0,1fr));align-items:stretch}
+.axis-line+.axis-line{border-top:1px solid var(--line)}
+.axis-line>b{align-self:center;color:var(--cyan)}
+.axis-measure{padding-block:10px}
+.axis-measure strong{font-size:1rem;color:var(--text)}
+.axis-track{height:5px;background:#282c22;position:relative;margin:3px 0}
+.axis-track i,.axis-track b{height:100%;background:var(--yellow);position:absolute}
+.axis-track b{width:3px;top:-3px;height:11px;background:var(--cyan)}
+.axis-before{color:var(--cyan)}
+.brief-bottom{margin-top:24px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px}
+.brief-bottom section{min-width:0}
+.brief-bottom section+section{padding-top:6px}
+.brief-data>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:5px 0;border-bottom:1px solid var(--line)}
+.brief-data dd{text-align:right}
+.brief-priority{margin-bottom:12px}
+.race-issue{width:100%;align-items:start;grid-template-columns:58px 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+.race-issue span:first-child{color:var(--cyan)}
+.race-issue small{margin-top:4px}
+.brief-bands{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.brief-bands button{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px;padding:8px;min-width:0;font-size:.875rem}
+.brief-bands button:disabled{opacity:.55}
+.brief-bands button:not(:disabled) strong{color:var(--cyan)}
+@media(max-width:760px){.brief-bands button{flex-direction:column;justify-content:flex-end;text-align:center;padding:6px 2px;font-size:.8125rem}}
+@media(max-width:1180px){
+  .nav button{padding-inline:10px}
+  .nav{padding-inline:14px;flex-wrap:wrap;justify-content:flex-start}
+  .race-stats button{padding:10px}
+  .race-stats strong{font-size:1.25rem}
+  .brief-bottom{grid-template-columns:1fr}
+}
+@media(max-width:950px){
+  .nav{gap:4px}
+  .nav [role=tablist]{width:100%}
+  .nav button{min-height:38px;flex:1}
+  .race-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .race-stats button:nth-child(3){border-left:0}
+  .race-stats button:nth-child(n+3){border-top:1px solid var(--line)}
+  .axis-line{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .axis-line>b{grid-column:1/-1;margin-top:12px}
+  .axis-line button:first-of-type{border-left:0;padding-left:0}
+}
+@media(max-width:760px){
+  .nav [role=tablist]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+  .nav button{font-size:.8125rem;padding:8px 3px;white-space:normal}
+  .nav .nav-guide{min-height:32px;padding:4px 8px}
+  .axis-measure{padding:9px 5px}
+  .axis-measure strong{font-size:.875rem}
+  .axis-before{font-size:.8125rem}
+  .brief-choice{width:100%}
+  .quad-details{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .workspace>aside{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .workspace>aside .session-tools{flex-wrap:wrap}
+  .race-panel .text-button{white-space:normal}
+  .page-heading{flex-wrap:wrap}
+}
+@media(max-width:380px){.nav [role=tablist]{grid-template-columns:repeat(2,minmax(0,1fr))}}
